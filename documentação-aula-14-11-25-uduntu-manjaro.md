@@ -14,7 +14,8 @@ chrome (codigo: pamac build google-chrome)
 
 visual code (codigo: pamac build visual-studio-code-bin) 
 
-#ubuntu 
+# ubuntu 
+
 depois de instalar a iso correta, coloquei a iso na maquina virtual
 
 meu pc ficou com a memoria cheia 
