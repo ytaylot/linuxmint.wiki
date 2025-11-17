@@ -24,4 +24,11 @@ mudei o disco, refiz a maquina, iniciei e coloquei o arquivo botavel
 
 instalei os drivers, os navegadores chromium, e instalei o vscode
 
-<img width="1440" height="786" alt="Captura de tela de 2025-11-17 16-00-54" src="https://github.com/user-attachments/assets/a44591e1-072f-4dd2-90da-9c37a528cff1" />
+# winux
+
+Em resumo, o Winux 11.25 utiliza uma combinação de tecnologias, com o Wine e o Proton (que é baseado no Wine) sendo as principais ferramentas para compatibilidade com software e jogos Windows, respetivamente. Ele não é baseado em nenhum desses softwares, mas sim em uma distribuição Linux (Kubuntu) que os inclui para oferecer a funcionalidade de rodar programas Windows. 
+---
+
+criei uma nova maquina e coloquei a iso
+
+configurei e instalei os drivers
