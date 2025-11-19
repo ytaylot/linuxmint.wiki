@@ -32,3 +32,4 @@ Em resumo, o Winux 11.25 utiliza uma combinação de tecnologias, com o Wine e o
 criei uma nova maquina e coloquei a iso
 
 configurei e instalei os drivers
+instalei os navegadores brave e chrome
